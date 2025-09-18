@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>General Knowledge Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <div id="start-screen" class="start-screen">
+            <h1>General Knowledge Quiz</h1>
+            <p>Test your knowledge with this quick 5-question quiz!</p>
+            <button id="start-btn">Start Quiz</button>
+        </div>
+
+        <div id="quiz" class="quiz hidden">
+            <div id="question-container">
+                <h2 id="question">Question goes here</h2>
+                <div id="answer-buttons" class="answer-grid">
+                    <!-- Answer buttons will be generated here by JavaScript -->
+                </div>
+            </div>
+            <div class="controls">
+                <button id="next-btn" class="next-btn hidden">Next Question</button>
+            </div>
+        </div>
+
+        <div id="results-screen" class="results-screen hidden">
+            <h2>Quiz Finished!</h2>
+            <p>Your final score is: <span id="final-score">0</span>/<span id="total-questions">5</span></p>
+            <button id="restart-btn">Restart Quiz</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
